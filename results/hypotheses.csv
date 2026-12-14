@@ -1,0 +1,9 @@
+h,basis,n,estimate,low,high,p,p_adj,status
+H1,"A, L(5 -> 10) - L(5 -> 5), reranker OFF, 95% CI",100,0.0100,0.0000,0.0300,0.7216,1.0000,refuted
+H2,"A, D_hard(5) - D_random(5), y_gold = 1 base, 95% CI",96,-0.0104,-0.0521,0.0208,1.0000,1.0000,refuted
+H3,"A, Delta_rr(10) - Delta_rr(0), S = 0.333 (95% CI 0.240 to 0.427), T = 0.100, 95% CI",96,0.2708,0.1667,0.3750,0.0010,0.0040,confirmed
+H4,"A, all pairs",43,0.9070,0.7840,0.9632,,,confirmed
+H4,"A, without UNSTABLE",42,0.9286,0.8099,0.9754,,,confirmed
+H4,"B, all pairs, descriptive",41,0.9756,0.8740,0.9957,,,confirmed
+H4,"B, without UNSTABLE, descriptive",40,0.9750,0.8712,0.9956,,,confirmed
+H5,"Acc_gold(A) - Acc_gold(B), same C_gold, 90% CI",100,-0.0300,-0.0600,-0.0100,0.2500,0.7500,refuted

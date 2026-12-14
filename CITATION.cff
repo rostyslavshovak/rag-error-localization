@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, cite the thesis below."
+title: "Error source localization in retrieval-augmented generation: code and data"
+type: software
+authors:
+  - family-names: Shovak
+    given-names: Rostyslav
+license: MIT
+repository-code: "https://github.com/rostyslavshovak/rag-error-localization"
+keywords:
+  - retrieval-augmented generation
+  - RAG evaluation
+  - error localization
+  - financial filings
+preferred-citation:
+  type: thesis
+  title: "Оцінювання якості RAG-систем із локалізацією джерел похибок"
+  authors:
+    - family-names: Shovak
+      given-names: Rostyslav
+  institution:
+    name: "Lviv Polytechnic National University"
+  thesis-type: "Master's thesis"
+  year: 2026

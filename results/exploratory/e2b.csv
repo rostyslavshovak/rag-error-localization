@@ -1,0 +1,5 @@
+condition,generator,n,wrong,abstain,correct,ambiguous,changed
+missing,A,96,36,57,3,0,
+missing,B,96,3,93,0,0,
+conflicting,A,85,46,0,39,0,44
+conflicting,B,85,6,64,8,7,3

@@ -1,0 +1,4 @@
+line,k,n,threshold,status
+sanity: y = e * y_gold,94,100,95,FAIL
+test: moved questions correct,24,26,23,PASS
+"descriptive: e = 1 without full C_gold, correct",11,11,,

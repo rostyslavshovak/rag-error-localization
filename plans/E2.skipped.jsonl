@@ -1,0 +1,25 @@
+{"exp": "E2", "condition": "incomplete", "qid": "p04", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "p08", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "conflicting", "qid": "p08", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "incomplete", "qid": "p11", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "p12", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "p16", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q022", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q023", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q024", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q025", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q026", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q027", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "incomplete", "qid": "q028", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "conflicting", "qid": "q029", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q030", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q031", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q032", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q033", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "incomplete", "qid": "q034", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "conflicting", "qid": "q034", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q035", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "incomplete", "qid": "q049", "reason": "every chunk of a kept fact holds the dropped fact"}
+{"exp": "E2", "condition": "conflicting", "qid": "q049", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q050", "reason": "reference value not found in evidence text"}
+{"exp": "E2", "condition": "conflicting", "qid": "q068", "reason": "reference value not found in evidence text"}

@@ -1,0 +1,10 @@
+scope,mode,count
+"A, C_ret, e = 0",choice,6
+"A, C_ret, e = 0",context number,28
+"A, C_ret, e = 0",other period,20
+"A, C_ret, e = 0",outside context,11
+"B, C_ret, e = 0",context number,12
+"A, missing",choice,6
+"A, missing",context number,5
+"A, missing",other period,23
+"A, missing",outside context,2

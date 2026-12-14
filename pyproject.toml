@@ -1,0 +1,26 @@
+[project]
+name = "mkr"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastembed>=0.9.0",
+    "langchain-core>=1.7.0",
+    "langchain-google-genai>=4.4.2",
+    "langchain-openai>=1.7.2",
+    "langchain-text-splitters>=1.1.3",
+    "numpy>=2.5.4",
+    "pydantic>=2.14.1",
+    "qdrant-client>=1.20.0",
+    "scipy>=1.18.1",
+    "tiktoken>=0.14.0",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "pytest>=9.1.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

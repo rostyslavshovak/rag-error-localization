@@ -1,0 +1,353 @@
+{
+ "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|2026-01-01/2026-06-30|srt:ProductOrServiceAxis=amzn:OnlineStoresMember|iso4217:USD": {
+  "accept": [
+   "7f1a64c1",
+   "e05e7638"
+  ],
+  "reject": {
+   "a04a0039": "another measure: repayment of short-term debt"
+  }
+ },
+ "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax|2026-04-01/2026-06-30|us-gaap:StatementBusinessSegmentsAxis=amzn:InternationalSegmentMember|iso4217:USD": {
+  "accept": [
+   "c97f45fb",
+   "e05e7638"
+  ]
+ },
+ "us-gaap:OperatingIncomeLoss|2026-01-01/2026-03-31|us-gaap:StatementBusinessSegmentsAxis=amzn:AmazonWebServicesSegmentMember|iso4217:USD": {
+  "accept": [
+   "593c5ab8"
+  ],
+  "reject": {
+   "12597003": "another measure: exchange rate effect on cash"
+  }
+ },
+ "us-gaap:CostsAndExpenses|2025-01-01/2025-03-31|us-gaap:StatementBusinessSegmentsAxis=amzn:NorthAmericaSegmentMember|iso4217:USD": {
+  "reject": {
+   "065874cc": "another measure: operating cash flow"
+  }
+ },
+ "us-gaap:Depreciation|2025-01-01/2025-12-31|us-gaap:StatementBusinessSegmentsAxis=amzn:InternationalSegmentMember|iso4217:USD": {
+  "reject": {
+   "c1a344a5": "another measure: operating income guidance",
+   "066fad93": "another measure: advertising expense",
+   "05f6cbaa": "another measure: video and music content"
+  }
+ },
+ "us-gaap:OperatingIncomeLoss|2022-01-01/2022-12-31|us-gaap:StatementBusinessSegmentsAxis=amzn:AmazonWebServicesSegmentMember|iso4217:USD": {
+  "accept": [
+   "faf9f4f0"
+  ]
+ },
+ "us-gaap:AccountsReceivableNetCurrent|2026-06-30|us-gaap:AccountsNotesLoansAndFinancingReceivableByReceivableTypeAxis=us-gaap:TradeAccountsReceivableMember|iso4217:USD": {
+  "rename": [
+   "By how much did Amazon's customer receivables, net increase from March 31, 2026 to June 30, 2026?",
+   "rule 7: the filing name \"customer receivables, net\""
+  ]
+ },
+ "us-gaap:OperatingLeaseLiabilityNoncurrent|2025-12-31||iso4217:USD": {
+  "reject": {
+   "fede3018": "another measure: equity investments",
+   "0c54de4e": "another measure: other income"
+  }
+ },
+ "us-gaap:Assets|2022-12-31||iso4217:USD": {
+  "reject": {
+   "6d2b2942": "another measure: total liabilities and equity (as in p09)"
+  }
+ },
+ "us-gaap:IncreaseDecreaseInAccountsReceivableAndOtherOperatingAssets|2026-04-01/2026-06-30||iso4217:USD": {
+  "reject": {
+   "3376d274": "another measure: face value of notes",
+   "3fbd6a65": "another measure: diluted EPS",
+   "07c67a3d": "another measure: face value of notes"
+  }
+ },
+ "us-gaap:OtherCommitmentDueInThirdYear|2026-06-30||iso4217:USD": {
+  "reject": {
+   "12597003": "another measure: exchange rate effect on cash"
+  },
+  "rename": [
+   "What were Amazon's other commitments due in 2029, as of March 31, 2026 and as of June 30, 2026?",
+   "fix: the 10-Q shows DueInThirdYear in the 2029 column"
+  ]
+ },
+ "us-gaap:ContractWithCustomerLiabilityCurrent|2026-06-30||iso4217:USD": {
+  "reject": {
+   "065874cc": "another measure: cash in foreign currencies",
+   "46bde09e": "another measure: cash in foreign currencies"
+  }
+ },
+ "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDueYearThree|2026-06-30||iso4217:USD": {
+  "rename": [
+   "What operating lease payments were due in 2029, as of March 31, 2026 and as of June 30, 2026?",
+   "fix: the 10-Q shows DueYearThree in the 2029 column"
+  ]
+ },
+ "amzn:LongTermDebtMaturitiesRepaymentsOfPrincipalAndInterestInYearTwo|2025-12-31||iso4217:USD": {
+  "reject": {
+   "34b5383e": "another measure: face value of notes",
+   "374d6e7e": "another measure: income taxes paid"
+  }
+ },
+ "us-gaap:FinanceLeaseLiabilityPaymentsDueAfterYearFive|2025-12-31||iso4217:USD": {
+  "reject": {
+   "3cede1d2": "another measure: cash paid for operating leases"
+  }
+ },
+ "us-gaap:OperatingLeaseCost|2025-01-01/2025-12-31||iso4217:USD": {
+  "reject": {
+   "c9007d2c": "another measure: face value of notes"
+  }
+ },
+ "amzn:LongTermDebtMaturitiesRepaymentsOfPrincipalAndInterestInYearThree|2024-12-31||iso4217:USD": {
+  "reject": {
+   "1ca78381": "another measure: self-insurance liabilities"
+  }
+ },
+ "us-gaap:EquitySecuritiesFvNiGainLoss|2024-01-01/2024-12-31||iso4217:USD": {
+  "rename": [
+   "What unrealized gains or losses on equity securities did Amazon record in other income (expense), net in fiscal year 2023 and in fiscal year 2024?",
+   "rule 7: note to the \"Equity securities\" line of the fair value table"
+  ]
+ },
+ "us-gaap:RetainedEarningsAccumulatedDeficit|2026-06-30||iso4217:USD": {
+  "accept": [
+   "dd56782a"
+  ]
+ },
+ "amzn:TechnologyAndInfrastructureExpense|2026-01-01/2026-06-30||iso4217:USD": {
+  "accept": [
+   "41c8ddcf"
+  ]
+ },
+ "us-gaap:DerivativeLiabilities|2026-06-30||iso4217:USD": {
+  "reject": {
+   "40abb5ee": "another measure: dilutive effect of shares"
+  },
+  "rename": [
+   "What liabilities had Amazon recorded for unrealized losses on its energy contracts measured at fair value as of June 30, 2026?",
+   "rule 7: the tag stands in the paragraph on energy contracts"
+  ]
+ },
+ "us-gaap:OperatingLeasePayments|2026-04-01/2026-06-30||iso4217:USD": {
+  "rename": [
+   "How much cash did Amazon pay for operating leases in the three months ended June 30, 2026?",
+   "rule 7: line \"Cash paid for operating leases\""
+  ]
+ },
+ "us-gaap:OtherComprehensiveIncomeLossTaxPortionAttributableToParent1|2026-01-01/2026-03-31|us-gaap:StatementEquityComponentsAxis=us-gaap:AccumulatedOtherComprehensiveIncomeMember|iso4217:USD": {
+  "accept": [
+   "21e9efa7"
+  ],
+  "rename": [
+   "What tax expense was netted against Amazon's total accumulated other comprehensive income (loss) as of March 31, 2026?",
+   "rule 7: the number stands in \"Total ending accumulated other comprehensive income (loss), net of tax\", not in the tax for the period. Also rule 9 after the spot check: in the AOCI tables a negative tax stands next to a gain, so it is an expense, and a positive tax stands next to a loss, so it is a benefit"
+  ],
+  "note": "the direction was added after the spot check. The wording match was counted before this change"
+ },
+ "us-gaap:NetCashProvidedByUsedInFinancingActivities|2026-01-01/2026-03-31||iso4217:USD": {
+  "accept": [
+   "bc9231ba",
+   "9a9a75e4"
+  ]
+ },
+ "us-gaap:RepaymentsOfShortTermDebt|2026-01-01/2026-03-31||iso4217:USD": {
+  "rename": [
+   "How much did Amazon pay for repayments of short-term debt, and other in the three months ended March 31, 2026?",
+   "rule 7: line \"Repayments of short-term debt, and other\""
+  ]
+ },
+ "us-gaap:OtherOperatingIncomeExpenseNet|2026-01-01/2026-06-30||iso4217:USD": {
+  "accept": [
+   "41c8ddcf",
+   "ff6e41ba"
+  ]
+ },
+ "us-gaap:NetCashProvidedByUsedInFinancingActivities|2025-04-01/2026-03-31||iso4217:USD": {
+  "accept": [
+   "bc9231ba",
+   "0206aaa6"
+  ]
+ },
+ "amzn:FulfillmentExpense|2025-04-01/2025-06-30||iso4217:USD": {
+  "accept": [
+   "41c8ddcf"
+  ],
+  "reject": {
+   "2fb33493": "another measure: operating cash flow"
+  }
+ },
+ "us-gaap:DepreciationDepletionAndAmortization|2025-01-01/2025-12-31|us-gaap:ChangeInAccountingEstimateByTypeAxis=us-gaap:ServiceLifeMember|iso4217:USD": {
+  "rename": [
+   "By how much did the change in the estimated useful lives of a subset of Amazon's servers and networking equipment increase depreciation and amortization expense in fiscal year 2025?",
+   "rule 7: the filing says \"servers and networking equipment\""
+  ]
+ },
+ "us-gaap:RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability|2025-01-01/2025-12-31||iso4217:USD": {
+  "rename": [
+   "What was the value of property and equipment that Amazon acquired under finance leases, net of remeasurements and modifications, in fiscal year 2025?",
+   "rule 7: the full line name"
+  ]
+ },
+ "us-gaap:RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability|2024-04-01/2025-03-31||iso4217:USD": {
+  "rename": [
+   "What was the value of assets that Amazon acquired under operating leases in the twelve months ended March 31, 2025?",
+   "rule 7: line \"Assets acquired under operating leases\""
+  ]
+ },
+ "us-gaap:EquitySecuritiesFvNiGainLoss|2025-04-01/2025-06-30||iso4217:USD": {
+  "rename": [
+   "What unrealized gain on equity securities did Amazon record in other income (expense), net in the three months ended June 30, 2025?",
+   "rule 7: note to the \"Equity securities\" line of the fair value table"
+  ]
+ },
+ "us-gaap:OtherNoncashIncomeExpense|2024-04-01/2025-03-31||iso4217:USD": {
+  "rename": [
+   "How much non-operating income, net did Amazon subtract from net income to arrive at operating cash flow in the twelve months ended March 31, 2025?",
+   "sign fix: the line \"Non-operating expense (income), net\" shows (3,539), so it is income"
+  ]
+ },
+ "us-gaap:UnrecognizedTaxBenefitsDecreasesResultingFromSettlementsWithTaxingAuthorities|2025-01-01/2025-12-31||iso4217:USD": {
+  "reject": {
+   "e96b466a": "another measure: exchange rate effect on expenses",
+   "fd92a8d2": "another measure: lease interest",
+   "e747d887": "another measure: financial liabilities"
+  },
+  "rename": [
+   "By how much did settlements with tax authorities decrease Amazon's unrecognized tax benefits in fiscal year 2025?",
+   "rule 7: line \"Settlements with tax authorities\""
+  ]
+ },
+ "us-gaap:IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities|2024-04-01/2025-03-31||iso4217:USD": {
+  "reject": {
+   "14852308": "another measure: segment additions to property and equipment"
+  }
+ },
+ "us-gaap:OtherNoncashIncomeExpense|2025-04-01/2025-06-30||iso4217:USD": {
+  "rename": [
+   "How much non-operating income, net did Amazon subtract from net income to arrive at operating cash flow in the three months ended June 30, 2025?",
+   "sign fix: the line \"Non-operating expense (income), net\" shows (1,258), so it is income"
+  ]
+ },
+ "amzn:ForeignCurrencyTransactionGainLossOnIntercompanyBalances|2025-01-01/2025-12-31||iso4217:USD": {
+  "reject": {
+   "12597003": "another measure: finance lease repayments"
+  }
+ },
+ "us-gaap:DerivativeLiabilities|2025-12-31||iso4217:USD": {
+  "reject": {
+   "d4ba93b4": "another measure: other tax credits",
+   "1cabc04c": "another measure: exchange rate effect on net sales"
+  },
+  "rename": [
+   "What liabilities had Amazon recorded for unrealized losses on its energy contracts measured at fair value as of December 31, 2025?",
+   "rule 7: the tag stands in the paragraph on energy contracts"
+  ]
+ },
+ "us-gaap:IncomeTaxReconciliationStateAndLocalIncomeTaxes|2025-01-01/2025-12-31||iso4217:USD": {
+  "rename": [
+   "How much did state and local income taxes, net of federal effect, add to Amazon's income tax expense in fiscal year 2025?",
+   "rule 7: line \"State and local income taxes, net of federal effect\""
+  ]
+ },
+ "us-gaap:RightOfUseAssetObtainedInExchangeForFinanceLeaseLiability|2024-07-01/2025-06-30||iso4217:USD": {
+  "reject": {
+   "b510791e": "another measure: change in inventories"
+  },
+  "rename": [
+   "What was the value of property and equipment that Amazon acquired under finance leases, net of remeasurements and modifications, in the twelve months ended June 30, 2025?",
+   "rule 7: the full line name"
+  ]
+ },
+ "us-gaap:FiniteLivedIntangibleAssetsAmortizationExpenseYearThree|2025-12-31||iso4217:USD": {
+  "reject": {
+   "4ab653da": "another measure: gross intangible assets",
+   "6cd850a8": "another measure: proceeds from sales of property and equipment",
+   "9b74652f": "another measure: foreign currency translation in OCI",
+   "3bfdaa92": "another measure: foreign currency translation in OCI",
+   "de9a32c6": "another measure: stock-based compensation in fulfillment"
+  }
+ },
+ "us-gaap:OtherComprehensiveIncomeUnrealizedHoldingGainLossOnSecuritiesArisingDuringPeriodTax|2025-01-01/2025-12-31|us-gaap:StatementEquityComponentsAxis=us-gaap:AccumulatedNetUnrealizedInvestmentGainLossMember|iso4217:USD": {
+  "accept": [
+   "93adc190"
+  ],
+  "rename": [
+   "What was the tax expense on the change in net unrealized gains (losses) on Amazon's available-for-sale debt securities in fiscal year 2025?",
+   "rule 7: line \"Change in net unrealized gains (losses), net of tax\". Also rule 9 after the spot check: in the AOCI tables a negative tax stands next to a gain, so it is an expense, and a positive tax stands next to a loss, so it is a benefit"
+  ],
+  "note": "the direction was added after the spot check. The wording match was counted before this change"
+ },
+ "us-gaap:AllocatedShareBasedCompensationExpense|2025-04-01/2025-06-30||iso4217:USD": {
+  "accept": [
+   "44123fb5"
+  ]
+ },
+ "us-gaap:SegmentExpenditureAdditionToLongLivedAssets|2021-01-01/2021-12-31||iso4217:USD": {
+  "rename": [
+   "What were Amazon's total net additions to property and equipment in fiscal year 2021?",
+   "rule 7: table caption \"Total net additions to property and equipment\""
+  ]
+ },
+ "us-gaap:OtherComprehensiveIncomeForeignCurrencyTranslationGainLossArisingDuringPeriodTax|2024-01-01/2024-12-31||iso4217:USD": {
+  "accept": [
+   "f299cb99"
+  ],
+  "reject": {
+   "ee48fdc3": "another measure: asset-backed securities",
+   "3bfdaa92": "another measure: tax on the balance, not for the year",
+   "21e9efa7": "another measure: tax on the balance, not for the year"
+  },
+  "rename": [
+   "What tax benefit was included in Amazon's foreign currency translation adjustments in other comprehensive income in fiscal year 2024?",
+   "rule 7: \"net of tax\" in the foreign currency translation line. Also rule 9 after the spot check: in the AOCI tables a negative tax stands next to a gain, so it is an expense, and a positive tax stands next to a loss, so it is a benefit"
+  ],
+  "note": "the direction was added after the spot check. The wording match was counted before this change"
+ },
+ "us-gaap:PropertyPlantAndEquipmentAndFinanceLeaseRightOfUseAssetAfterAccumulatedDepreciationAndAmortization|2024-12-31||iso4217:USD": {
+  "accept": [
+   "c0fcecae"
+  ]
+ },
+ "us-gaap:RepaymentsOfShortTermDebt|2022-01-01/2022-12-31||iso4217:USD": {
+  "reject": {
+   "a9a7a794": "another measure: operating income"
+  },
+  "rename": [
+   "How much did Amazon pay for repayments of short-term debt, and other in fiscal year 2022?",
+   "rule 7: line \"Repayments of short-term debt, and other\""
+  ]
+ },
+ "us-gaap:StockIssuedDuringPeriodValueEmployeeBenefitPlan|2024-01-01/2024-12-31||iso4217:USD": {
+  "rename": [
+   "What was the total increase in Amazon's stockholders' equity from stock-based compensation and issuance of employee benefit plan stock in fiscal year 2024?",
+   "rule 7: a line of the equity table"
+  ]
+ },
+ "us-gaap:NoncurrentAssets|2022-12-31|srt:StatementGeographicalAxis=us-gaap:NonUsMember|iso4217:USD": {
+  "rename": [
+   "What were Amazon's non-U.S. property and equipment, net and operating leases as of December 31, 2022?",
+   "rule 7: the filing says \"property and equipment, net and operating leases\""
+  ]
+ },
+ "us-gaap:SegmentExpenditureAdditionToLongLivedAssets|2024-01-01/2024-12-31||iso4217:USD": {
+  "rename": [
+   "What were Amazon's total net additions to property and equipment in fiscal year 2024?",
+   "rule 7: table caption \"Total net additions to property and equipment\""
+  ]
+ },
+ "us-gaap:NoncurrentAssets|2025-12-31|srt:StatementGeographicalAxis=us-gaap:NonUsMember|iso4217:USD": {
+  "note": "the wording does not come from the metadata alone: the line name was known from the check of the former q098. The wording match of the spot check is not informative for this question"
+ },
+ "us-gaap:OtherNonoperatingIncomeExpense|2023-01-01/2023-12-31||iso4217:USD": {
+  "accept": [
+   "b6516df9",
+   "8830254d"
+  ],
+  "rename": [
+   "What was Amazon's other income (expense), net in fiscal year 2023?",
+   "rule 7: line \"Other income (expense), net\""
+  ]
+ }
+}

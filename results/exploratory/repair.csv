@@ -1,0 +1,19 @@
+stage,n,config,delivered,correct
+retriever top-50,4,k10_off,0,0
+retriever top-50,4,k1_on,0,0
+retriever top-50,4,k3_on,0,0
+retriever top-50,4,k5_on,0,0
+retriever top-50,4,k10_on,0,0
+retriever top-50,4,hybrid_k5,1,1
+retriever top-20,11,k10_off,0,0
+retriever top-20,11,k1_on,0,0
+retriever top-20,11,k3_on,0,0
+retriever top-20,11,k5_on,0,0
+retriever top-20,11,k10_on,0,0
+retriever top-20,11,hybrid_k5,7,6
+cut-off,24,k10_off,8,8
+cut-off,24,k1_on,10,10
+cut-off,24,k3_on,20,20
+cut-off,24,k5_on,22,21
+cut-off,24,k10_on,24,22
+cut-off,24,hybrid_k5,17,16

@@ -1,0 +1,13 @@
+method,group,n,e5,e10
+dense,all,100,59,68
+dense,pilot,20,18,18
+dense,main,80,41,50
+bm25,all,100,84,90
+bm25,pilot,20,14,14
+bm25,main,80,70,76
+rrf,all,100,86,96
+rrf,pilot,20,19,20
+rrf,main,80,67,76
+reranker,all,100,81,85
+reranker,pilot,20,19,19
+reranker,main,80,62,66

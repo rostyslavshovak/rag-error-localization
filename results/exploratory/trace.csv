@@ -1,0 +1,36 @@
+config,stage,n,correct,ret
+k1_off,retriever top-50,4,0,4
+k1_off,retriever top-20,11,0,11
+k1_off,cut-off,43,0,42
+k1_off,delivered,42,41,0
+k3_off,retriever top-50,4,0,4
+k3_off,retriever top-20,11,0,11
+k3_off,cut-off,30,1,28
+k3_off,delivered,55,52,0
+k5_off,retriever top-50,4,0,4
+k5_off,retriever top-20,11,0,11
+k5_off,cut-off,26,1,24
+k5_off,delivered,59,57,0
+k10_off,retriever top-50,4,0,4
+k10_off,retriever top-20,11,0,11
+k10_off,cut-off,17,0,16
+k10_off,delivered,68,64,0
+k1_on,retriever top-50,4,0,4
+k1_on,retriever top-20,11,0,11
+k1_on,reranker,32,0,30
+k1_on,delivered,53,53,0
+k3_on,retriever top-50,4,0,4
+k3_on,retriever top-20,11,0,11
+k3_on,reranker,8,0,7
+k3_on,delivered,77,74,0
+k5_on,retriever top-50,4,0,4
+k5_on,retriever top-20,11,0,11
+k5_on,reranker,4,0,4
+k5_on,delivered,81,78,0
+k10_on,retriever top-50,4,0,4
+k10_on,retriever top-20,11,0,11
+k10_on,reranker,0,0,0
+k10_on,delivered,85,80,0
+hybrid_k5,candidates,0,0,0
+hybrid_k5,cut-off,14,0,14
+hybrid_k5,delivered,86,80,0

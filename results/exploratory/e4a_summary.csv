@@ -1,0 +1,4 @@
+line,k,n,threshold,status
+test: evidence arm correct,37,39,35,PASS
+control: sham arm correct,0,39,2,PASS
+contrast: exact McNemar p,1.5e-11,39,0.0500,PASS
